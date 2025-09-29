@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plurel | Shop</title>
+  <link rel="icon" type="image/ico" href="images/plurel.ico" />
+  <link rel="stylesheet" href="css/shop.css" />
+</head>
+<body>
+
+<!-- Shop Navbar (renamed class) -->
+<header class="navbar">
+    <div class="container">
+      <h1 class="logo">Plurel</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="tips.html">Tips</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="javascript:void(0);" id="cart-toggle">
+              🛒 <span id="cart-count" class="cart-badge">0</span>
+            </a>            
+          </li> 
+        </ul>
+      </nav>
+  
+      <!-- Login/Register Buttons -->
+      <div class="auth-buttons">
+        <a href="login.html" class="btn login-btn">Login</a>
+        <a href="register.html" class="btn register-btn">Register</a>
+      </div>
+      <div class="user-icon hidden" id="userIcon">
+        <i class="fas fa-user-circle"></i>
+      </div>
+    </div>
+  </header>
+
+  <button id="scrollTopBtn" title="Scroll to top">↑</button>
+
+<!-- Shop Page Banner Slider -->
+<section class="shop-slider">
+    <div class="slider-container">
+      <div class="slide active" style="background-image: url('images/shop/weyoung.jpg');">
+        <div class="slide-content">
+          <h2>We Young</h2>
+          <p>Weyoung is a multifunctional essence formulated with plant-based actives, designed to restore and protect your skin’s natural barrier. Its fast-absorbing texture penetrates deeply to hydrate, soothe irritation, and visibly improve texture over time. Perfect for all skin types, Weyoung is your everyday ritual for resilient, healthy-looking skin with a radiant finish.</p>
+        </div>
+      </div>
+      <div class="slide" style="background-image: url('images/shop/pka.jpg');">
+        <div class="slide-content">
+          <h2>Pka Blush</h2>
+          <p>Pka is kind of a beauty blush brand name by Pich Pisey. There are many colors for you to choose base on yous skin tune. It's pretty and easy to use, make you fell lively and natural.</p>
+        </div>
+      </div>
+      <div class="slide" style="background-image: url('images/shop/besoma.jpg');">
+        <div class="slide-content">
+          <h2>Besoman Beauty</h2>
+          <p>We are a small brand with a big vision and mission to help you progress your skin journey with no hustle. To us, it's about progression not perfection.</p>
+        </div>
+      </div>
+
+      <button class="slider-btn prev">&#10094;</button>
+      <button class="slider-btn next">&#10095;</button>
+    </div>
+  </section>
+
+  <section class="promo-banner">
+    🌸 Spring Sale! Enjoy <strong>20% OFF</strong> all Serums – Use Code: <em>PLUREL20</em> 🌸
+  </section>  
+
+  <section class="featured-collections">
+    <h3>Featured Collections</h3>
+    <div class="collections-grid">
+      <div class="collection-card">
+        <img src="images/shop/glow-boosters.jpg" alt="Glow Boosters Collection" />
+        <h4>Glow Boosters</h4>
+        <p>Vitamin C & Brightening Essentials</p>
+      </div>
+      <div class="collection-card">
+        <img src="images/shop/hydration-heroes.jpg" alt="Hydration Heroes Collection" />
+        <h4>Hydration Heroes</h4>
+        <p>Moisturizers & Oils for Deep Hydration</p>
+      </div>
+      <div class="collection-card">
+        <img src="images/shop/sun-protect.jpg" alt="Sun Protect Collection" />
+        <h4>Sun Protect</h4>
+        <p>SPF & After-Sun Care</p>
+      </div>
+    </div>
+  </section>  
+
+  <section class="how-to-guide">
+    <div class="guide-content">
+      <h3>Need Skincare Tips?</h3>
+      <p>Discover expert skincare routines, product recommendations, and personalized advice to help your skin glow.</p>
+      <a href="tips.html" class="btn btn-primary">Explore Tips & Guides</a>
+    </div>
+    <div class="guide-illustration" aria-hidden="true">
+      <img src="images/shop/skincare-idea.png" alt="" />
+    </div>
+  </section>
+   
+  <!-- featured-collections -->
+  <section class="shop-controls">
+    <div class="filters-container">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search for products..." />
+        <button id="searchBtn"><i class="fas fa-search"></i></button>
+      </div>
+  
+      <div class="filter-item">
+        <label for="categorySelect">Category</label>
+        <select id="categorySelect">
+          <option value="all">All</option>
+          <option value="moisturizers">Moisturizers</option>
+          <option value="cleansers">Cleansers</option>
+          <option value="serums">Serums</option>
+          <option value="spf">SPF</option>
+        </select>
+      </div>
+  
+      <div class="filter-item price-range">
+        <label for="priceRange">Max Price: $<span id="priceValue">100</span></label>
+        <input type="range" id="priceRange" min="10" max="100" value="100" />
+      </div>
+  
+      <div class="filter-item">
+        <label for="sortSelect">Sort by</label>
+        <select id="sortSelect">
+          <option value="newest">Newest</option>
+          <option value="popular">Most Popular</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+  </section>  
+
+  <!-- Product Grid -->
+  <section class="shop-products featured">
+    <h3>All Products</h3>
+    <div class="product-grid">
+      <div class="product-card" data-category="spf">
+        <img src="images/shop/hydration-heroes.jpg" alt="Hydrating Glow Cream">
+        <h4>Hydrating Glow Cream</h4>
+        <p>Deeply hydrates your skin with natural ingredients and zero residue.</p>
+        <div class="card-bottom-row">
+            <span class="price">$29.99</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p12" 
+                data-name="Hydrating Glow Cream"
+                data-price="29.00" 
+                data-image="images/shop/hydration-heroes.jpg">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+  
+      <div class="product-card" data-category="cleansers">
+        <img src="images/cleanser.jpg" alt="Daily Cleanser">
+        <h4>Daily Gentle Cleanser</h4>
+        <p>Removes impurities without drying. Great for daily skincare routine.</p>
+        <div class="card-bottom-row">
+            <span class="price">$25.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p13" 
+                data-name="Daily Gentle Cleanser"
+                data-price="25.00" 
+                data-image="images/cleanser.jpg">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+  
+      <div class="product-card" data-category="serums">
+        <img src="images/moisturizer.jpg" alt="Vitamin C Serum">
+        <h4>Vitamin C Radiance Serum</h4>
+        <p>Brightens and evens out skin tone for a glowing complexion.</p>
+        <div class="card-bottom-row">
+            <span class="price">$30.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p14" 
+                data-name="Vitamin C Radiance Serum"
+                data-price="30.00" 
+                data-image="images/moisturizer.jpg">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+  
+      <div class="product-card" data-category="spf">
+        <img src="images/sunscreen.jpg" alt="SPF Moisturizer">
+        <h4>SPF 50+ Moisturizer</h4>
+        <p>Broad spectrum sun protection + all-day hydration in one bottle.</p>
+        <div class="card-bottom-row">
+            <span class="price">$28.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p15" 
+                data-name="SPF 50+ Moisturizer"
+                data-price="28.00" 
+                data-image="images/sunscreen.jpg">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+      
+      <div class="product-card" data-category="serums">
+        <img src="images/serum.jpg" alt="SPF Moisturizer">
+        <h4>Brightening Face Serum</h4>
+        <p>Daily glow booster delivers a powerful dose of antioxidants to reverse environmental damage for brighter.</p>
+        <div class="card-bottom-row">
+            <span class="price">$32.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p16" 
+                data-name="Brightening Face Serum"
+                data-price="32.00" 
+                data-image="images/serum.jpg">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="spf">
+        <img src="images/glow-balm.jpg" alt="SPF Moisturizer">
+        <h4>Glow Balm</h4>
+        <p>Multi-use balm to hydrate lips, cheeks, and dry spots. Great for daily touch-ups.</p>
+        <div class="card-bottom-row">
+            <span class="price">$18.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p17" 
+                data-name="Glow Balm"
+                data-price="18.00" 
+                data-image="images/glow-balm.jpg">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="spf">
+        <img src="images/night-repair-cream.jpg" alt="SPF Moisturizer">
+        <h4>Night Repair Cream</h4>
+        <p>Regenerates skin overnight with ceramides, peptides, and soothing botanicals.</p>
+        <div class="card-bottom-row">
+            <span class="price">$38.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p18" 
+                data-name="Night Repair Cream"
+                data-price="38.00" 
+                data-image="images/night-repair-cream.jpg">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="moisturizers">
+        <img src="images/moisture-boost.jpg" alt="SPF Moisturizer">
+        <h4>Moisture Booster</h4>
+        <p>Long-lasting hydration for dry skin. Lightweight, non-greasy, and clean formula.</p>
+        <div class="card-bottom-row">
+            <span class="price">$32.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p19" 
+                data-name="Moisture Booster"
+                data-price="32.00" 
+                data-image="images/moisture-boost.jpg">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="spf">
+        <img src="images/shop/sun-protect.jpg" alt="SPF Moisturizer">
+        <h4>SPF 50+ Daily Shield</h4>
+        <p>Protects against sun damage and keeps your skin moisturized all day long.</p>
+        <div class="card-bottom-row">
+            <span class="price">$24.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p20" 
+                data-name="SPF 50+ Daily Shield"
+                data-price="24.00" 
+                data-image="images/shop/sun-protect.jpg">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="spf">
+        <img src="images/shop/rose-melt-cleansing-balm.jpg" alt="Rose Melt Cleansing Balm">
+        <h4>Rose Melt Cleansing Balm</h4>
+        <p>Melts away makeup and impurities while nourishing with rosehip oil.</p>
+        <div class="card-bottom-row">
+          <span class="price">$19.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p21" 
+              data-name="Rose Melt Cleansing Balm"
+              data-price="19.00" 
+              data-image="images/shop/rose-melt-cleansing-balm.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>      
+      
+      <div class="product-card" data-category="cleansers">
+        <img src="images/shop/hydrating-toner-mist.jpg" alt="Hydrating Toner Mist">
+        <h4>Hydrating Toner Mist</h4>
+        <p>Preps and tones with aloe & rose water for a fresh glow.</p>
+        <div class="card-bottom-row">
+          <span class="price">$16.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p22" 
+              data-name="Hydrating Toner Mist"
+              data-price="16.00" 
+              data-image="images/shop/hydrating-toner-mist.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      
+      <div class="product-card" data-category="serums">
+        <img src="images/shop/niacinamide-pore-refiner.jpg" alt="Niacinamide Pore Refiner">
+        <h4>Niacinamide Pore Refiner</h4>
+        <p>Minimizes pores, smooths texture, and balances sebum production.</p>
+        <div class="card-bottom-row">
+          <span class="price">$24.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p23" 
+              data-name="Niacinamide Pore Refiner"
+              data-price="24.00" 
+              data-image="images/shop/niacinamide-pore-refiner.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>      
+      
+      <div class="product-card" data-category="spf">
+        <img src="images/shop/gel-face-moisturizer.jpg" alt="AquaGlow Water Cream">
+        <h4>AquaGlow Water Cream</h4>
+        <p>Ultra-lightweight, oil-free hydration powered by glacier water.</p>
+        <div class="card-bottom-row">
+          <span class="price">$21.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p24" 
+              data-name="AquaGlow Water Cream"
+              data-price="21.00" 
+              data-image="images/shop/gel-face-moisturizer.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>      
+      
+      <div class="product-card" data-category="spf">
+        <img src="images/shop/mineral-spf-30-sunscreen.jpg" alt="Mineral SPF 30 Sunscreen">
+        <h4>Mineral SPF 30 Sunscreen</h4>
+        <p>Non-greasy broad-spectrum protection with zinc oxide and green tea.</p>
+        <div class="card-bottom-row">
+          <span class="price">$20.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p25" 
+              data-name="Mineral SPF 30 Sunscreen"
+              data-price="20.00" 
+              data-image="images/shop/mineral-spf-30-sunscreen.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>      
+      
+      <div class="product-card" data-category="cleansers">
+        <img src="images/shop/purifying-clay-mask.jpg" alt="Purifying Clay Mask">
+        <h4>Purifying Clay Mask</h4>
+        <p>Draws out impurities with kaolin clay and tea tree oil.</p>
+        <div class="card-bottom-row">
+          <span class="price">$19.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p25" 
+              data-name="Purifying Clay Mask"
+              data-price="19.00" 
+              data-image="images/shop/purifying-clay-mask.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      
+      <div class="product-card" data-category="spf">
+        <img src="images/shop/under-eye-cream.jpg" alt="Under Eye Cream">
+        <h4>Under Eye Cream</h4>
+        <p>Targets puffiness and dark circles with caffeine and peptides.</p>
+        <div class="card-bottom-row">
+          <span class="price">$21.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p26" 
+              data-name="Under Eye Cream"
+              data-price="21.00" 
+              data-image="images/shop/under-eye-cream.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      
+      <div class="product-card" data-category="spf">
+        <img src="images/shop/nourishing-lip-balm.jpg" alt="Nourishing Lip Balm">
+        <h4>Nourishing Lip Balm</h4>
+        <p>Shea butter & jojoba oil for deeply hydrated, soft lips.</p>
+        <div class="card-bottom-row">
+          <span class="price">$8.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p27" 
+              data-name="Nourishing Lip Balm"
+              data-price="8.00" 
+              data-image="images/shop/nourishing-lip-balm.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      
+      <div class="product-card" data-category="serums">
+        <img src="images/shop/squalane-face-oil.jpg" alt="Squalane Face Oil">
+        <h4>Squalane Face Oil</h4>
+        <p>Restores skin elasticity and seals in moisture without greasiness.</p>
+        <div class="card-bottom-row">
+          <span class="price">$28.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p28" 
+              data-name="Squalane Face Oil"
+              data-price="28.00" 
+              data-image="images/shop/squalane-face-oil.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      
+      <div class="product-card" data-category="cleansers">
+        <img src="images/shop/aha-exfoliating-toner.jpg" alt="AHA Exfoliating Toner">
+        <h4>AHA Exfoliating Toner</h4>
+        <p>Refines texture, unclogs pores and boosts skin radiance.</p>
+        <div class="card-bottom-row">
+          <span class="price">$23.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p29" 
+              data-name="AHA Exfoliating Toner"
+              data-price="23.00" 
+              data-image="images/shop/aha-exfoliating-toner.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      
+      <div class="product-card" data-category="moisturizers">
+        <img src="images/shop/rose-quartz-roller.jpg" alt="Rose Quartz Roller">
+        <h4>Rose Quartz Roller</h4>
+        <p>Boosts circulation, reduces puffiness & improves product absorption.</p>
+        <div class="card-bottom-row">
+          <span class="price">$15.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p30" 
+              data-name="Ultra Rich Body Butter"
+              data-price="15.00" 
+              data-image="images/shop/rose-quartz-roller.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+      
+      <div class="product-card" data-category="spf">
+        <img src="images/shop/ultra-rich-body-butter.jpg" alt="Body Butter">
+        <h4>Ultra Rich Body Butter</h4>
+        <p>Deep nourishment with coconut & mango butter for soft skin.</p>
+        <div class="card-bottom-row">
+          <span class="price">$35.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p31" 
+              data-name="Ultra Rich Body Butter"
+              data-price="35.00" 
+              data-image="images/shop/ultra-rich-body-butter.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="serums">
+        <img src="images/shop/pka.jpg" alt="Body Butter">
+        <h4>Pka Blush</h4>
+        <p>Radiate a soft, natural glow with every sweep.</p>
+        <div class="card-bottom-row">
+          <span class="price">$14.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p32" 
+              data-name="Pka Blush"
+              data-price="14.00" 
+              data-image="images/shop/pka.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="spf">
+        <img src="images/shop/weyoung.jpg" alt="Body Butter">
+        <h4>Weyoung</h4>
+        <p>Nature meets science for balanced, nourished skin.</p>
+        <div class="card-bottom-row">
+          <span class="price">$26.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p33" 
+              data-name="Weyoung"
+              data-price="26.00" 
+              data-image="images/shop/weyoung.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="moisturizers">
+        <img src="images/shop/besoma.jpg" alt="Body Butter">
+        <h4>Besoma Skin Beauty</h4>
+        <p>Elegance in a bottle — transform your skincare routine.</p>
+        <div class="card-bottom-row">
+          <span class="price">$30.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p34" 
+              data-name="Besoma Skin Beauty"
+              data-price="26.00" 
+              data-image="images/shop/besoma.jpg">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>  
+
+  <!-- assurance-sections -->
+  <section class="assurance-section">
+    <div class="container">
+      <h3 class="section-title">Shop With Confidence</h3>
+      <div class="assurance-grid">
+        <div class="assurance-card">
+          <img src="images/shop/free-shipping.png" alt="Free Shipping">
+          <h4>Free Shipping</h4>
+          <p>On all orders over $30 — fast, tracked, and secure.</p>
+        </div>
+        <div class="assurance-card">
+          <img src="images/shop/easy-returns.png" alt="Easy Returns">
+          <h4>Easy 7-Day Returns</h4>
+          <p>Changed your mind? No problem. Quick and easy return process.</p>
+        </div>
+        <div class="assurance-card">
+          <img src="images/shop/secure-payment.png" alt="Secure Payment">
+          <h4>100% Secure Payment</h4>
+          <p>Safe checkout with end-to-end encryption and multiple options.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- trending-section -->
+  <section class="trending-section">
+    <div class="container">
+      <h3 class="section-title">🔥 Customer Favorites</h3>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="badge">🔥 Trending</div>
+          <img src="images/shop/pka.jpg" alt="Pka Blush">
+          <h4>Pka Blush</h4>
+          <p>Lightweight silky blush for a natural pop of glow.</p>
+          <div class="card-bottom-row">
+            <span class="price">$14.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p32" 
+                data-name="Pka Blush"
+                data-price="14.00" 
+                data-image="images/shop/pka.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+  
+        <div class="product-card">
+          <div class="badge">🔥 Trending</div>
+          <img src="images/shop/weyoung.jpg" alt="Weyoung">
+          <h4>Weyoung</h4>
+          <p>Botanical essence for deeply hydrated, balanced skin.</p>
+          <div class="card-bottom-row">
+            <span class="price">$26.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p33" 
+                data-name="Weyoung"
+                data-price="26.00" 
+                data-image="images/shop/weyoung.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+  
+        <div class="product-card">
+          <div class="badge">🔥 Trending</div>
+          <img src="images/shop/besoma.jpg" alt="Besoma Beauti">
+          <h4>Besoma Skin Beauty</h4>
+          <p>Peptide-rich serum to restore radiance and elasticity.</p>
+          <div class="card-bottom-row">
+            <span class="price">$30.00</span>
+            <button 
+                class="add-to-cart" 
+                data-id="p34" 
+                data-name="Besoma Skin Beauty"
+                data-price="30.00" 
+                data-image="images/shop/besoma.jpg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> 
+  
+    <!-- Slide-in Cart Sidebar -->
+    <div id="cartSidebar" class="cart-sidebar">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="close-btn" onclick="toggleCartSidebar()">×</button>
+      </div>
+      <div id="cartItemsContainer"></div>
+      <div class="cart-summary" id="cartSummary"></div>
+      <button class="clear-btn" onclick="clearCart()">Clear Cart</button>
+    </div>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="images/favicon.png" alt="logo" style="height: 180px; width: 180px;">
+        <p>Natural. Clean. Radiant. Your skin deserves the best.</p>
+      </div>
+  
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</h1></a></li>
+          <li><a href="tips.html">Tips</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+  
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fas fa-envelope"></i> support@plurel.com</p>
+        <p><i class="fas fa-phone-alt"></i> +855 123 456 789</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>&copy; 2025 Plurel. All rights reserved.</p>
+    </div>
+  </footer>
+
+    <!-- LOGIN & REGISTER DROPDOWN FORMS -->
+    <div id="authModal" class="auth-modal hidden">
+      <div class="auth-modal-content">
+        <button class="close-auth-modal" onclick="closeAuthModal()">&times;</button>
+        <div class="tabs">
+          <button id="loginTab" class="tab active" onclick="switchTab('login')">Login</button>
+          <button id="registerTab" class="tab" onclick="switchTab('register')">Register</button>
+        </div>
+
+        <form id="loginForm" class="auth-form">
+          <h3>Login</h3>
+          <input type="email" id="loginEmail" placeholder="Email" required />
+          <input type="password" id="loginPassword" placeholder="Password" required />
+          <button type="submit">Login</button>
+        </form>
+
+        <form id="registerForm" class="auth-form hidden">
+          <h3>Register</h3>
+          <input type="text" id="registerName" placeholder="Name" required />
+          <input type="email" id="registerEmail" placeholder="Email" required />
+          <input type="password" id="registerPassword" placeholder="Password" required />
+          <button type="submit">Register</button>
+        </form>
+
+        <p id="authSuccessMessage" class="success-msg"></p>
+      </div>
+    </div>
+  
+  <script src="js/shop-slider.js"></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plurel | Tips</title>
+    <link rel="icon" type="image/ico" href="images/plurel.ico" />
+    <link rel="stylesheet" href="css/tips.css" />
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container">
+        <h1 class="logo">Plurel</h1>
+        <nav>
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="tips.html">Tips</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    
+        <!-- Login/Register Buttons -->
+        <div class="auth-buttons">
+            <a href="login.html" class="btn login-btn">Login</a>
+            <a href="register.html" class="btn register-btn">Register</a>
+        </div>
+        <div class="user-icon hidden" id="userIcon">
+          <i class="fas fa-user-circle"></i>
+        </div>
+        </div>
+    </header>
+
+    <button id="scrollTopBtn" title="Scroll to top">↑</button>
+
+    <!-- TIPS HERO SECTION -->
+    <section class="tips-hero">
+        <h2>Skincare Tips for Every Glow</h2>
+          <p>Tailored advice by skin type. Learn. Apply. Glow.</p>
+        <button id="open-quiz-btn" class="quiz-cta">Take the Skin Type Quiz</button>
+    </section>
+    
+    <!-- FILTER BUTTONS -->
+    <section class="filter-section">
+        <button class="filter-btn active" data-type="all">All</button>
+        <button class="filter-btn" data-type="oily">Oily</button>
+        <button class="filter-btn" data-type="dry">Dry</button>
+        <button class="filter-btn" data-type="combination">Combination</button>
+        <button class="filter-btn" data-type="sensitive">Sensitive</button>
+    </section>
+    
+    <!-- TIPS GRID -->
+    <section class="tips-grid">
+        <div class="tip-card" data-type="oily">
+            <img src="images/tips/oily-skin.jpg" alt="Oily Skin Tip">
+            <h4>Use Clay Masks Weekly</h4>
+            <p>Clay masks help control shine and reduce clogged pores for oily skin types.</p>
+        </div>
+        <div class="tip-card" data-type="dry">
+            <img src="images/tips/dry-skin.jpg" alt="Dry Skin Tip">
+            <h4>Layer Hydration</h4>
+            <p>Apply a hydrating toner before your moisturizer to deeply nourish dry skin.</p>
+        </div>
+        <div class="tip-card" data-type="combination">
+            <img src="images/tips/combination-skin.jpg" alt="Combination Skin Tip">
+            <h4>Zone Treatment</h4>
+            <p>Use mattifying products on the T-zone and hydration on cheeks for balance.</p>
+        </div>
+            <div class="tip-card" data-type="sensitive">
+            <img src="images/tips/sensitive-skin.jpg" alt="Sensitive Skin Tip">
+            <h4>Use Fragrance-Free Products</h4>
+            <p>Choose gentle, fragrance-free products to prevent irritation and redness.</p>
+        </div>
+    </section>
+    
+    <!-- STEP-BY-STEP ROUTINE -->
+    <section class="routine-section">
+        <h3>Step-by-Step Skincare Routine</h3>
+        <div class="routine-grid">
+        <div class="routine-step">
+            <span>1</span>
+            <h5>Cleanser</h5>
+            <p>Start with a gentle cleanser suited to your skin type.</p>
+        </div>
+        <div class="routine-step">
+            <span>2</span>
+            <h5>Serum</h5>
+            <p>Apply targeted serums to address specific concerns.</p>
+        </div>
+        <div class="routine-step">
+            <span>3</span>
+            <h5>Moisturizer</h5>
+            <p>Lock in hydration and support your skin barrier.</p>
+        </div>
+        <div class="routine-step">
+            <span>4</span>
+            <h5>SPF</h5>
+            <p>Always finish with SPF to protect your glow.</p>
+        </div>
+        </div>
+    </section>
+    
+    <!-- MYTH VS FACT ACCORDION -->
+    <section class="myth-fact advanced">
+        <h3><i class="fas fa-question-circle"></i> Myth vs. Fact</h3>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-btn">
+              <span class="label myth">Myth</span>
+              Oily skin doesn’t need moisturizer
+            </button>
+            <div class="accordion-content">
+              <p><span class="label fact">Fact:</span> Moisturizing helps balance oil production and prevent breakouts.</p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn">
+              <span class="label myth">Myth</span>
+              Natural = Always Better
+            </button>
+            <div class="accordion-content">
+              <p><span class="label fact">Fact:</span> Natural ingredients can irritate some skin; synthetic ones can be safer.</p>
+            </div>
+          </div>
+        </div>
+    </section>
+    
+    <!-- EXPERT TIPS -->
+    <section class="expert-tips">
+        <h3>Our Experts Say</h3>
+        <div class="experts">
+        <div class="expert">
+            <img src="images/tips/my_photo.jpg" alt="Expert 1">
+            <p><strong>Dr. Raksantra</strong> <br>"Always double cleanse if you wear makeup daily."</p>
+        </div>
+        <div class="expert">
+            <img src="images/tips/expert.jpg" alt="Expert 2">
+            <p><strong>Dr. Kunthy Sreang</strong> <br>"SPF is the most powerful anti-aging tool."</p>
+        </div>
+        <div class="expert">
+            <img src="images/tips/daniel.jpg" alt="Expert 2">
+            <p><strong>Dr. Daniel Sister</strong> <br>"Dr Daniel L. Sister is a world-renowned cosmetic, anti-ageing and hormone specialist."</p>
+        </div>
+        <div class="expert">
+            <img src="images/tips/roshini.jpg" alt="Expert 2">
+            <p><strong>Dr. Roshini Raj On</strong> <br>"She serves as medical advisor to Melitas Ventures."</p>
+        </div>
+        </div>
+    </section>
+    
+    <!-- DID YOU KNOW FACTS -->
+    <section class="did-you-know">
+        <h3>Did You Know?</h3>
+            <div class="facts">
+            <div class="fact">Most people only apply half the amount of sunscreen needed.</div>
+            <div class="fact">Hydration starts from within. Drink enough water!</div>
+            <div class="fact">The skin renews itself every 28 days.</div>
+        </div>
+    </section>
+    
+    <!-- DOWNLOADABLE ROUTINE PDF -->
+    <section class="download-routine">
+        <h3>Printable Routine Card</h3>
+        <p>Download your daily skincare checklist and stay on track!</p>
+        <a href="images/tips/Total-Skincare-Guide.pdf" class="btn-download" download>Download PDF</a>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-brand">
+            <img src="images/favicon.png" alt="logo" style="height: 180px; width: 180px;">
+            <p>Natural. Clean. Radiant. Your skin deserves the best.</p>
+          </div>
+      
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="shop.html">Shop</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+      
+          <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <p><i class="fas fa-envelope"></i> support@glowskin.com</p>
+            <p><i class="fas fa-phone-alt"></i> +855 123 456 789</p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+      
+        <div class="footer-bottom">
+          <p>&copy; 2025 GlowSkin. All rights reserved.</p>
+        </div>
+      </footer>
+
+      <!-- LOGIN & REGISTER DROPDOWN FORMS -->
+    <div id="authModal" class="auth-modal hidden">
+      <div class="auth-modal-content">
+        <button class="close-auth-modal" onclick="closeAuthModal()">&times;</button>
+        <div class="tabs">
+          <button id="loginTab" class="tab active" onclick="switchTab('login')">Login</button>
+          <button id="registerTab" class="tab" onclick="switchTab('register')">Register</button>
+        </div>
+
+        <form id="loginForm" class="auth-form">
+          <h3>Login</h3>
+          <input type="email" id="loginEmail" placeholder="Email" required />
+          <input type="password" id="loginPassword" placeholder="Password" required />
+          <button type="submit">Login</button>
+        </form>
+
+        <form id="registerForm" class="auth-form hidden">
+          <h3>Register</h3>
+          <input type="text" id="registerName" placeholder="Name" required />
+          <input type="email" id="registerEmail" placeholder="Email" required />
+          <input type="password" id="registerPassword" placeholder="Password" required />
+          <button type="submit">Register</button>
+        </form>
+
+        <p id="authSuccessMessage" class="success-msg"></p>
+      </div>
+    </div>
+    
+    <div id="quiz-modal" class="quiz-modal hidden">
+      <div class="quiz-content">
+        <button id="close-quiz-btn" class="close-quiz">&times;</button>
+        <h3>Skin Type Quiz</h3>
+        <form id="skin-quiz-form">
+          <label>1. How does your skin usually feel at the end of the day?</label><br>
+          <select name="q1">
+            <option value="dry">Dry</option>
+            <option value="oily">Oily</option>
+            <option value="normal">Normal</option>
+            <option value="combination">Combination</option>
+          </select><br><br>
+    
+          <label>2. Do you experience acne or clogged pores?</label><br>
+          <select name="q2">
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+          </select><br><br>
+    
+          <label>3. Is your skin sensitive or prone to redness?</label><br>
+          <select name="q3">
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+          </select><br><br>
+    
+          <button type="submit" class="submit-quiz-btn">Get My Recommendation</button>
+        </form>
+    
+        <div id="quiz-result" class="hidden"></div>
+      </div>
+    </div>
+    
+    <script src="js/tips.js"></script>
+</body>
+</html>

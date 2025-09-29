@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plurel | Blogs</title>
+    <link rel="icon" type="image/ico" href="images/plurel.ico" />
+    <link rel="stylesheet" href="css/blog.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container">
+          <h1 class="logo">Plurel</h1>
+          <nav>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="shop.html">Shop</a></li>
+              <li><a href="tips.html">Tips</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+      
+          <!-- Login/Register Buttons -->
+          <div class="auth-buttons">
+            <a href="login.html" class="btn login-btn">Login</a>
+            <a href="register.html" class="btn register-btn">Register</a>
+          </div>
+          <div class="user-icon hidden" id="userIcon">
+            <i class="fas fa-user-circle"></i>
+          </div>
+        </div>
+      </header>
+
+      <button id="scrollTopBtn" title="Scroll to top">↑</button>
+
+<section class="blog-hero">
+  <h1>Plurel Blog</h1>
+  <p>Welcome to the Plurel Blog, your trusted companion on the journey to radiant, healthy skin. <br>Whether you're just starting your skincare routine or you’re a seasoned enthusiast, <br>our blog offers a wealth of expert advice, product tips, and real-life stories to guide and inspire you.</p>
+</section>
+
+<!-- Blog Posts Grid -->
+<section class="blog-grid container">
+    <h2>Latest Articles</h2>
+    <div class="grid">
+      <div class="blog-post" data-category="skincare">
+        <img src="images/blogs/skincare.jpg" alt="5 Steps to Glowing Skin" />
+        <div class="post-content">
+          <h3>5 Steps to Glowing Skin</h3>
+          <p>Discover a simple skincare routine that guarantees results for radiant, healthy skin.</p>
+          <span class="date">July 5, 2025</span>
+          <a href="post1.html" class="read-more">Read More</a>
+        </div>
+      </div>
+  
+      <div class="blog-post" data-category="routine">
+        <img src="images/blogs/morning.jpg" alt="Morning vs Night Routine" />
+        <div class="post-content">
+          <h3>Morning vs. Night Skincare: What’s the Difference?</h3>
+          <p>Learn how your skincare products work best depending on the time of day.</p>
+          <span class="date">July 3, 2025</span>
+          <a href="post2.html" class="read-more">Read More</a>
+        </div>
+      </div>
+  
+      <div class="blog-post" data-category="ingredients">
+        <img src="images/blogs/skincare-ingredients.jpg" alt="Top 3 Active Ingredients" />
+        <div class="post-content">
+          <h3>Top 3 Active Ingredients Your Skin Needs</h3>
+          <p>We break down Niacinamide, Vitamin C, and Hyaluronic Acid—how they help and when to use them.</p>
+          <span class="date">June 30, 2025</span>
+          <a href="post3.html" class="read-more">Read More</a>
+        </div>
+      </div>
+  
+      <div class="blog-post" data-category="tips">
+        <img src="images/blogs/dealing.jpg" alt="Dealing With Acne" />
+        <div class="post-content">
+          <h3>Dealing With Acne the Right Way</h3>
+          <p>Tips to manage acne-prone skin gently and effectively without harsh treatments.</p>
+          <span class="date">June 27, 2025</span>
+          <a href="post4.html" class="read-more">Read More</a>
+        </div>
+      </div>
+    </div>
+  </section>  
+
+<!-- Sidebar -->
+<aside class="blog-sidebar container">
+  <h4>Recent Posts</h4>
+  <ul>
+    <li><a href="#">How to layer skincare</a></li>
+    <li><a href="#">What is double cleansing?</a></li>
+    <li><a href="#">SPF myths debunked</a></li>
+  </ul>
+</aside>
+
+<section class="featured-article container">
+    <div class="featured-card">
+      <img src="images/blogs/cover.jpg" alt="Featured Post">
+      <div class="featured-content">
+        <h2>Glow From Within: The Ultimate Skincare Ritual</h2>
+        <p>Discover the full skincare routine that transforms your glow, one product at a time.
+          Your skin deserves a ritual that’s more than just routine — it’s a moment of care, intention, and transformation. 
+          At Plurel, we craft each product to work in harmony, bringing you visible results and lasting confidence.
+        </p>
+        <a href="post.html" class="read-more">Read Full Story →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="author-spotlight container">
+    <h3>Meet Our Experts</h3>
+    <div class="authors-grid">
+      <div class="author-card">
+        <img src="images/blogs/lina.jpg" alt="Dr. Lina Cheng">
+        <h4>Dr. Lina Cheng</h4>
+        <p>Dermatologist & Content Creator</p>
+      </div>
+      <div class="author-card">
+        <img src="images/blogs/ella.jpg" alt="Ella Rae">
+        <h4>Ella Rae</h4>
+        <p>Beauty Writer & Product Tester</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="popular-posts container">
+    <h3>Most Loved Reads</h3>
+    <div class="carousel">
+      <div class="carousel-item">
+        <img src="images/blogs/serum-book.jpg" alt="">
+        <h4>Serum Secrets</h4>
+      </div>
+      <div class="carousel-item">
+        <img src="images/blogs/the-spf-truth.jpg" alt="">
+        <h4>The SPF Truth</h4>
+      </div>
+      <div class="carousel-item">
+        <img src="images/blogs/avoid.jpg" alt="">
+        <h4>Skincare Mistakes to Avoid</h4>
+      </div>
+      <div class="carousel-item">
+        <img src="images/blogs/the-glow.jpg" alt="">
+        <h4>The Glow Up Guide</h4>
+      </div>
+      <div class="carousel-item">
+        <img src="images/blogs/glowskin.jpg" alt="">
+        <h4>GlowSkin Product Awards</h4>
+      </div>
+    </div>
+  </section>
+
+  <section class="subscribe-cta">
+    <h2>Get Skincare Tips Straight to Your Inbox</h2>
+    <form>
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+  
+  <!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <img src="images/favicon.png" alt="logo" style="height: 180px; width: 180px;">
+      <p>Natural. Clean. Radiant. Your skin deserves the best.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="tips.html">Tips</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p><i class="fas fa-envelope"></i> support@plurel.com</p>
+      <p><i class="fas fa-phone-alt"></i> +855 123 456 789</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Plurel. All rights reserved.</p>
+  </div>
+</footer>
+
+    <!-- LOGIN & REGISTER DROPDOWN FORMS -->
+    <div id="authModal" class="auth-modal hidden">
+      <div class="auth-modal-content">
+        <button class="close-auth-modal" onclick="closeAuthModal()">&times;</button>
+        <div class="tabs">
+          <button id="loginTab" class="tab active" onclick="switchTab('login')">Login</button>
+          <button id="registerTab" class="tab" onclick="switchTab('register')">Register</button>
+        </div>
+
+        <form id="loginForm" class="auth-form">
+          <h3>Login</h3>
+          <input type="email" id="loginEmail" placeholder="Email" required />
+          <input type="password" id="loginPassword" placeholder="Password" required />
+          <button type="submit">Login</button>
+        </form>
+
+        <form id="registerForm" class="auth-form hidden">
+          <h3>Register</h3>
+          <input type="text" id="registerName" placeholder="Name" required />
+          <input type="email" id="registerEmail" placeholder="Email" required />
+          <input type="password" id="registerPassword" placeholder="Password" required />
+          <button type="submit">Register</button>
+        </form>
+
+        <p id="authSuccessMessage" class="success-msg"></p>
+      </div>
+    </div>
+
+<script src="js/blog.js"></script>
+</body>
+</html>

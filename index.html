@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Plurel | Home</title>
+  <link rel="icon" type="image/ico" href="images/plurel.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Plurel</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="tips.html">Tips</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="javascript:void(0);" id="cart-toggle">
+              🛒 <span id="cart-count" class="cart-badge">0</span>
+            </a>            
+          </li>          
+        </ul>
+      </nav>
+  
+      <!-- Login/Register Buttons -->
+      <div class="auth-buttons">
+        <a href="login.html" class="btn login-btn">Login</a>
+        <a href="register.html" class="btn register-btn">Register</a>
+      </div>
+      <div class="user-icon hidden" id="userIcon">
+        <i class="fas fa-user-circle"></i>
+      </div>
+    </div>
+  </header>
+  
+  <button id="scrollTopBtn" title="Scroll to top">↑</button>
+  
+<!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Glow Naturally with Plurel Skincare</h2>
+      <p>Gentle. Clean. Effective skincare for every skin type.</p>
+      <a href="shop.html" class="btn">Explore Products</a>
+    </div>
+  </section>
+
+
+  <!-- Featured Products -->
+  <section class="featured">
+    <h3>Featured Products</h3>
+    <div class="product-grid">
+      
+      <div class="product-card">
+        <img src="images/glow-balm.jpg" alt="Glow Balm">
+        <h4>Glow Balm</h4>
+        <p>Multi-use balm to hydrate lips, cheeks, and dry spots. Great for daily touch-ups.</p>
+        <div class="card-bottom-row">
+          <span class="price">$18.00</span>
+          <button 
+              class="add-to-cart" 
+              data-id="p01" 
+              data-name="Glow Balm"
+              data-price="18.00" 
+              data-image="images/glow-balm.jpg">
+              Add to Cart
+          </button>
+        </div>
+      </div>
+  
+      <div class="product-card">
+        <img src="images/moisture-boost.jpg" alt="Moisture Boost">
+        <h4>Moisture Boost</h4>
+        <p>Long-lasting hydration for dry skin. Lightweight, non-greasy, and clean formula.</p>
+        <div class="card-bottom-row">
+          <span class="price">$32.00</span>
+          <button 
+            class="add-to-cart" 
+            data-id="p02" 
+            data-name="Moisture Boost"
+            data-price="32.00" 
+            data-image="images/moisture-boost.jpg">
+          Add to Cart
+        </button>
+        </div>
+      </div>
+  
+      <div class="product-card">
+        <img src="images/shop/sun-protect.jpg" alt="SPF 50 Serum">
+        <h4>SPF 50+ Daily Shield</h4>
+        <p>Protects against sun damage and keeps your skin moisturized all day long.</p>
+        <div class="card-bottom-row">
+          <span class="price">$24.00</span>
+          <button 
+            class="add-to-cart" 
+            data-id="p03" 
+            data-name="SPF 50+ Daily Shield"
+            data-price="24.00" 
+            data-image="images/shop/sun-protect.jpg">
+          Add to Cart
+        </button>
+        </div>
+      </div>
+  
+      <div class="product-card">
+        <img src="images/night-repair-cream.jpg" alt="Night Repair">
+        <h4>Night Repair Cream</h4>
+        <p>Regenerates skin overnight with ceramides, peptides, and soothing botanicals.</p>
+        <div class="card-bottom-row">
+          <span class="price">$38.00</span>
+          <button 
+            class="add-to-cart" 
+            data-id="p04" 
+            data-name="Night Repair Cream"
+            data-price="38.00" 
+            data-image="images/night-repair-cream.jpg">
+          Add to Cart
+        </button>
+        </div>
+      </div>
+  
+    </div>
+  </section>
+  
+  <!-- Brand Story -->
+  <section class="brand-story">
+    <div class="brand-story-container">
+      <div class="brand-story-text">
+        <h3>Our Story</h3>
+        <p>
+          At Plurel, we believe in the power of natural ingredients to transform your skin and boost your confidence. Our mission is to deliver clean, effective, and luxurious skincare that brings out your natural glow.
+        </p>
+        <p>
+          Founded in 2020, we are committed to sustainability, cruelty-free practices, and transparency in everything we do. Join us on this beautiful journey to healthier skin.
+        </p>
+      </div>
+      <div class="brand-story-image">
+        <img src="images/facial.jpg" alt="Brand Story Image" />
+      </div>
+    </div>
+  </section>  
+
+
+  <!-- Testimonials Slider -->
+  <section class="testimonials">
+    <h3>What Our Customers Say</h3>
+    <div class="testimonial-slider">
+      <div class="testimonial-card">
+        <p>"Plurel has completely transformed my routine. My skin has never felt this soft!"</p>
+        <h5>— Lisa M.</h5>
+      </div>
+      <div class="testimonial-card">
+        <p>"I love the clean ingredients and subtle scents. My go-to brand forever."</p>
+        <h5>— Sarah K.</h5>
+      </div>
+      <div class="testimonial-card">
+        <p>"Affordable, effective, and beautiful packaging. 10/10!"</p>
+        <h5>— Jenny L.</h5>
+      </div>
+      <div class="testimonial-card">
+        <p>"After just one week, I noticed the glow. My skin feels so nourished!"</p>
+        <h5>— Dara C.</h5>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="newsletter-container">
+      <div class="newsletter-text">
+        <h3>Join Our Plurel Community ✨</h3>
+        <p>Be the first to know about exclusive offers, new products, and skincare tips. No spam—just skin love.</p>
+      </div>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+    <small style="color: #aaa; display: block; margin-top: 15px;">
+      We respect your privacy. Unsubscribe anytime.
+    </small>    
+  </section>
+
+  <!-- Sidebar -->
+  <div id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="close-btn" onclick="toggleCartSidebar()">×</button>
+    </div>
+    <div id="cartItemsContainer"></div>
+    <div class="cart-summary" id="cartSummary"></div>
+    <button class="clear-btn" onclick="clearCart()">Clear Cart</button>
+  </div>
+
+  <!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <img src="images/favicon.png" alt="logo" style="height: 180px; width: 180px;">
+      <p>Natural. Clean. Radiant. Your skin deserves the best.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="tips.html">Tips</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p><i class="fas fa-envelope"></i> support@plurel.com</p>
+      <p><i class="fas fa-phone-alt"></i> +855 123 456 789</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Plurel. All rights reserved.</p>
+  </div>
+</footer>
+
+    <!-- LOGIN & REGISTER DROPDOWN FORMS -->
+    <div id="authModal" class="auth-modal hidden">
+      <div class="auth-modal-content">
+        <button class="close-auth-modal" onclick="closeAuthModal()">&times;</button>
+        <div class="tabs">
+          <button id="loginTab" class="tab active" onclick="switchTab('login')">Login</button>
+          <button id="registerTab" class="tab" onclick="switchTab('register')">Register</button>
+        </div>
+
+        <form id="loginForm" class="auth-form">
+          <h3>Login</h3>
+          <input type="email" id="loginEmail" placeholder="Email" required />
+          <input type="password" id="loginPassword" placeholder="Password" required />
+          <button type="submit">Login</button>
+        </form>
+
+        <form id="registerForm" class="auth-form hidden">
+          <h3>Register</h3>
+          <input type="text" id="registerName" placeholder="Name" required />
+          <input type="email" id="registerEmail" placeholder="Email" required />
+          <input type="password" id="registerPassword" placeholder="Password" required />
+          <button type="submit">Register</button>
+        </form>
+
+        <p id="authSuccessMessage" class="success-msg"></p>
+      </div>
+    </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
